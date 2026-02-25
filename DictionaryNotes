@@ -1,0 +1,93 @@
+1.
+------------------------------------------------------------------------------------------------------------------------
+Which of these about a dictionary is false?
+(A) The values of a dictionary can be accessed using keys
+(B) The keys of a dictionary can not be accessed using values
+(C) The keys of the dictionary must be mutable
+(D) Dictionaries are mutable
+
+Answer: (C) The keys of the dictionary must be mutable
+
+Explanation: A dictionary is like a phonebook. The names are the keys, and the phone numbers are the values.
+
+    You find a phone number by looking up a name (A is true).
+
+    You can't easily find a name just by having a phone number (B is true).
+
+    You can change a dictionary after you make it (D is true).
+
+    The names in a phonebook have to be written in a way that doesn't change, or you'll lose them. Keys in a dictionary can't be lists or other changeable things (C is false).
+    
+----------------------------------------------------------------------------------------------------------------------
+2.
+------------------------------------------------------------------------------------------------------------------------
+update()
+
+What it does: It's like adding stickers to your sticker collection from another sheet.
+
+Simple example:
+my_toys = {"car": "red", "ball": "blue"}
+new_toys = {"doll": "pink", "car": "yellow"}
+my_toys.update(new_toys)
+print(my_toys)
+
+Output: {"car": "yellow", "ball": "blue", "doll": "pink"}
+
+What happened:
+
+    Added the new "doll" toy
+
+    Changed the "car" from red to yellow (if a key already exists, update changes its value)
+
+----------------------------------------------------------------------------------------------------------------------
+3.
+------------------------------------------------------------------------------------------------------------------------
+setdefault()
+
+What it does: It's like asking your mom for something. If she has it, she gives it to you. If she doesn't, she goes and gets it for you, and now you have it.
+
+Simple example:
+
+my_pocket = {"candy": 2, "marbles": 5}
+
+# I ask for "candy" - she has it, so I get 2
+print(my_pocket.setdefault("candy", 10))  # Output: 2
+
+# I ask for "toy" - she doesn't have it, so she gets me 1 toy
+print(my_pocket.setdefault("toy", 1))     # Output: 1
+
+print(my_pocket)  # Now I have {"candy": 2, "marbles": 5, "toy": 1}
+
+----------------------------------------------------------------------------------------------------------------------
+4.
+------------------------------------------------------------------------------------------------------------------------
+get()
+
+What it does: It's like peeking in a box to see if something is there. If it's there, you see it. If it's not, you just see a "nothing" sign instead of getting upset.
+
+Simple example:
+
+my_box = {"apple": 3, "banana": 2}
+
+# Peek for apple - it's there, so I see 3
+print(my_box.get("apple"))        # Output: 3
+
+# Peek for orange - it's not there, so I see "Nothing" (or None)
+print(my_box.get("orange"))       # Output: None
+
+# I can also say "if not there, show me this instead"
+print(my_box.get("orange", 0))    # Output: 0
+
+----------------------------------------------------------------------------------------------------------------------
+5.
+------------------------------------------------------------------------------------------------------------------------
+
+Key difference from setdefault():
+
+    get() just looks and tells you what's there
+
+    setdefault() looks AND adds it if it's missing
+
+----------------------------------------------------------------------------------------------------------------------
+6.
+------------------------------------------------------------------------------------------------------------------------

@@ -1,0 +1,16 @@
+------------------
+Differentiate explicit & implicit data conversion with example:
+
+Implicit Conversion	                Explicit Conversion
+Happens automatically by Python	    Programmer manually converts using functions
+Also called "type coercion"	        Also called "type casting"
+Python converts smaller type        Programmer forces conversion even if data might be lost
+to larger to avoid data loss	
+
+Examples:
+
+    Implicit: x = 5 + 3.2 → 5 (int) becomes 5.0 (float) automatically, result is 8.2 (float)
+
+    Explicit: x = int(3.7) → Manually convert float to int, result is 3 (data lost)
+
+--------------------------

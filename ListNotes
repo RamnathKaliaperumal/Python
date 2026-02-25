@@ -1,0 +1,35 @@
+1.
+------------------------------------------------------------------------------------------------------------------------
+Assertion (A): 
+The expression my_list[:] in Python creates a shallow copy of my_list.
+Reason (R): 
+Slicing a list always creates a new list object, 
+and a full slice [:] copies all references from the original list into this new list object.
+
+(A) Both A and R are true and R is the correct explanation for A
+(B) Both A and R are true and R is not the correct explanation for A
+(C) A is True but R is False
+(D) A is False but R is True
+
+Answer: (A) Both A and R are true and R is the correct explanation for A
+
+Explanation:
+
+    A is true: 
+    my_list[:] makes a new copy (like taking a photocopy).
+
+    R is true and explains A: 
+    When you slice from beginning to end [:], Python makes a brand new list and 
+    puts all the references (pointers to items) from the original into it. 
+    This is exactly what a shallow copy is!
+
+----------------------------------------------------------------------------------------------------------------------
+2.
+------------------------------------------------------------------------------------------------------------------------
+The main difference between the append() and extend() functions in Python is how they add elements to a list. 
+append() adds a single element to the end of the list as a whole. 
+extend() adds multiple elements from an iterable (such as a list, tuple, or set) to the list.
+
+----------------------------------------------------------------------------------------------------------------------
+3.
+------------------------------------------------------------------------------------------------------------------------

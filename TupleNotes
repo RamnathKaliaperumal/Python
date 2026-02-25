@@ -1,0 +1,27 @@
+1.
+------------------------------------------------------------------------------------------------------------------------
+
+Assertion (A): 
+A Python tuple is immutable, meaning its elements cannot be changed after creation.
+Reason (R): 
+If a tuple contains a mutable element like a list, the contents of that list can be modified.
+
+(A) Both A and R are true and R is the correct explanation for A
+(B) Both A and R are true and R is not the correct explanation for A
+(C) A is True but R is False
+(D) A is False but R is True
+
+Answer: (B) Both A and R are true and R is not the correct explanation for A
+
+Explanation:
+
+    A is true: 
+    A tuple is like a sealed envelope - you can't change what's inside once it's sealed.
+
+    R is also true: 
+    If the sealed envelope contains a list (which is like a whiteboard you can write on), 
+    you can still erase and write on that whiteboard even though it's inside the envelope.
+
+    R is NOT the correct explanation for A: 
+    The reason talks about an exception to the rule, not why tuples are immutable. 
+    They're two different facts about tuples.
